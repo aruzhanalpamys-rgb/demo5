@@ -1,0 +1,72 @@
+body {
+  background-color: rgb(214, 214, 102);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+.container {
+  background-color: white;
+  width: 600px;
+  height: 730px;
+  border-radius: 20px;
+  padding: 40px 20px;
+}
+.searchInput {
+  width: 500px;
+  padding: 10px;
+}
+.searchButton {
+  padding: 10px;
+}
+.one {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  margin-top: 20px;
+}
+.card {
+  background-color: rgba(255, 174, 0, 0.807);
+  width: 300px;
+  padding: 20px;
+  border-radius: 10px;
+}
+.card img {
+  width: 300px;
+  height: 230px;
+}
+.mealName {
+  text-align: center;
+}
+.ingredients {
+  height: 200px;
+  display: grid;
+  grid-template-columns: repeat(3, 200px);
+  grid-template-rows: repeat(4, 40px);
+  margin-top: 30px;
+  margin-left: 40px;
+}
+.row {
+  display: flex;
+}
+.viewRecipe {
+  height: 30px;
+  margin-top: 20px;
+}
+
+.viewRecipe {
+  padding: 5px;
+  background-color: rgb(255, 200, 0);
+  border: none;
+  font-weight: 700;
+  border-radius: 10px;
+  height: 40px;
+}
+.card p {
+  text-align: center;
+}
+.card h1 {
+  text-align: center;
+}
+.x {
+  padding: 10px;
+}
